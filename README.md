@@ -1,63 +1,24 @@
 <!-- Header -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:16a34a,50:84cc16,100:f59e0b&height=200&section=header&text=Wong%20Jia%20Hui&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Software%20Engineering%20%C2%B7%20UTM%20%C2%B7%20Hackathon%20Team%20Leader&descSize=18&descAlignY=58&animation=fadeIn" alt="Wong Jia Hui" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:836871,50:cdadab,100:f6cdb6&height=200&section=header&text=Wong%20Jia%20Hui&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Software%20Engineering%20%C2%B7%20UTM%20%C2%B7%20Hackathon%20Team%20Leader&descSize=18&descAlignY=58&animation=fadeIn" alt="Wong Jia Hui" />
 
 <div align="center">
 
 <a href="https://wong-jia-hui-portfolio.vercel.app">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=2800&pause=900&color=16A34A&center=true&vCenter=true&width=620&lines=I+turn+ideas+into+systems+that+work+in+real+life.;Building+3D+energy+studios+%E2%9A%A1;AI+%C2%B7+Full-stack+%C2%B7+IoT+%C2%B7+3D;2%C3%97+Hackathon+Champion+%F0%9F%8F%86" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=2800&pause=900&color=A37E84&center=true&vCenter=true&width=620&lines=I+turn+ideas+into+systems+that+work+in+real+life.;Building+3D+energy+studios+%E2%9A%A1;AI+%C2%B7+Full-stack+%C2%B7+IoT+%C2%B7+3D;2%C3%97+Hackathon+Champion+%F0%9F%8F%86" alt="Typing intro" />
 </a>
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-wong--jia--hui--portfolio-111?style=for-the-badge&logo=vercel&logoColor=white)](https://wong-jia-hui-portfolio.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Wong%20Jia%20Hui-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/wong-jia-hui-b09081418/)
-[![Email](https://img.shields.io/badge/Email-wongjiahui.0111-16a34a?style=for-the-badge&logo=gmail&logoColor=white)](mailto:wongjiahui.0111@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-wong--jia--hui--portfolio-1d1a1b?style=for-the-badge&logo=vercel&logoColor=white)](https://wong-jia-hui-portfolio.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Wong%20Jia%20Hui-836871?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/wong-jia-hui-b09081418/)
+[![Email](https://img.shields.io/badge/Email-wongjiahui.0111-a37e84?style=for-the-badge&logo=gmail&logoColor=white)](mailto:wongjiahui.0111@gmail.com)
 
-![CGPA](https://img.shields.io/badge/CGPA-4.00%20%2F%204.00-84cc16?style=flat-square)
-![Champion](https://img.shields.io/badge/%F0%9F%A5%87%20Champion-%C3%972-f59e0b?style=flat-square)
-![Latest](https://img.shields.io/badge/Latest-1st%20Runner--Up%20%C2%B7%20ATOX%202026-16a34a?style=flat-square)
-![Profile views](https://komarev.com/ghpvc/?username=jiahui-1101&style=flat-square&color=16a34a&label=profile+views)
+![CGPA](https://img.shields.io/badge/CGPA-4.00%20%2F%204.00-cdadab?style=flat-square)
+![Champion](https://img.shields.io/badge/%F0%9F%A5%87%20Champion-%C3%972-1d1a1b?style=flat-square)
+![Latest](https://img.shields.io/badge/Latest-1st%20Runner--Up%20%C2%B7%20ATOX%202026-a37e84?style=flat-square)
+![Profile views](https://komarev.com/ghpvc/?username=jiahui-1101&style=flat-square&color=917f88&label=profile+views)
 
 </div>
-
----
-
-## 🆕 Latest — ATOX × TAMAPUSC Malaysia AI Hackathon 2026
-
-<table>
-<tr>
-<td width="58%">
-<a href="https://ener-path-ai.vercel.app/"><img src="assets/enerpath-energy-studio.jpg" alt="EnerPath AI Interactive Energy Studio — 3D factories with rooftop solar" /></a>
-</td>
-<td width="42%">
-
-### ⚡ EnerPath AI
-**From Land to Low Carbon**
-
-🥈 **1st Runner-Up** &nbsp;·&nbsp; 🌍 **Best Social Impact Award**
-<br/>Team **NJHL** · 6 Dec 2026
-
-A renewable-energy planning & adoption platform helping Malaysian SMEs get past the real barriers to going solar — upfront cost, financing, policy eligibility and landlord consent.
-
-**My role:** Team Leader & Product Lead · built the **Interactive Energy Studio** (3D factory visualisation, rooftop PV configuration, scenario comparison).
-
-[![Live demo](https://img.shields.io/badge/Live%20demo-ener--path--ai-84cc16?style=flat-square&logo=vercel&logoColor=black)](https://ener-path-ai.vercel.app/)
-[![Code](https://img.shields.io/badge/Code-EnerPathAI-111?style=flat-square&logo=github)](https://github.com/jiahui-1101/EnerPathAI)
-
-</td>
-</tr>
-</table>
-
-```mermaid
-flowchart LR
-    A["⚡ Smart Assessment<br/>& GIS Mapping<br/><i>Zi Shan Bong</i>"] --> B["📊 Decision Engine<br/>solar · policy · finance<br/><i>Lee Mei Shuet</i>"]
-    B --> C["🏭 Interactive<br/>Energy Studio (3D)<br/><b>Wong Jia Hui</b>"]
-    C --> D["🤝 Adoption &<br/>Financing<br/><i>Loh Su Ting</i>"]
-    D --> E["🏛️ Privacy &<br/>Regional Intelligence<br/><i>Wong Zi Qi</i>"]
-    style C fill:#84cc16,stroke:#166534,color:#0b2a12
-```
-
-> *“Building a meaningful product goes beyond individual features. Winning Best Social Impact mattered because our goal wasn’t just to calculate solar potential — it was to help businesses actually adopt renewable energy.”*
 
 ---
 
@@ -79,6 +40,7 @@ const jiaHui = {
 ## 🏆 Hackathon journey
 
 ```mermaid
+%%{init: {'theme':'base','themeVariables':{'cScale0':'#ebd7ce','cScale1':'#cdadab','cScale2':'#a37e84','cScale3':'#917f88','cScale4':'#836871','cScale5':'#f6cdb6','cScale6':'#1d1a1b','cScaleLabel6':'#ffffff','cScaleLabel4':'#ffffff','cScaleLabel3':'#ffffff','cScaleLabel2':'#ffffff'}}}%%
 timeline
     title From first hackathon to latest podium
     Oct 2025 : 🥇 Champion — CodeNection (UTMBright)
@@ -102,6 +64,49 @@ timeline
 | 🤖 **Top 8** | UTM Robocon AutoCar Challenge | 2024 | Individual |
 | 🎯 **Finalist** | Delulu Hackathon | 2025 | Individual |
 
+<table>
+<tr>
+<td width="56%">
+<a href="https://ener-path-ai.vercel.app/"><img src="assets/enerpath-energy-studio.jpg" alt="EnerPath AI Interactive Energy Studio — 3D factories with rooftop solar" /></a>
+</td>
+<td width="44%" valign="top">
+
+#### ✦ Latest · 6 Dec 2026
+### ⚡ EnerPath AI — *From Land to Low Carbon*
+🥈 **1st Runner-Up** · 🌏 **Best Social Impact Award**
+<br/>ATOX × TAMAPUSC Malaysia AI Hackathon 2026 · Team **NJHL**
+
+Solar planning & adoption for Malaysian SMEs: cost, financing, policy eligibility and landlord consent.
+As **Leader & Product Lead**, I built the **Interactive Energy Studio**: 3D factories, rooftop PV configuration and scenario comparison.
+
+[![Live demo](https://img.shields.io/badge/Live%20demo-ener--path--ai-a37e84?style=flat-square&logo=vercel&logoColor=white)](https://ener-path-ai.vercel.app/)
+[![Code](https://img.shields.io/badge/Code-EnerPathAI-1d1a1b?style=flat-square&logo=github)](https://github.com/jiahui-1101/EnerPathAI)
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>How the five EnerPath modules fit together</b></summary>
+<br/>
+
+```mermaid
+flowchart LR
+    A["⚡ Smart Assessment<br/>& GIS Mapping<br/><i>Zi Shan Bong</i>"] --> B["📊 Decision Engine<br/>solar · policy · finance<br/><i>Lee Mei Shuet</i>"]
+    B --> C["🏭 Interactive<br/>Energy Studio (3D)<br/><b>Wong Jia Hui</b>"]
+    C --> D["🤝 Adoption &<br/>Financing<br/><i>Loh Su Ting</i>"]
+    D --> E["🏛️ Privacy &<br/>Regional Intelligence<br/><i>Wong Zi Qi</i>"]
+    style A fill:#ebd7ce,stroke:#a37e84,color:#1d1a1b
+    style B fill:#ebd7ce,stroke:#a37e84,color:#1d1a1b
+    style C fill:#836871,stroke:#1d1a1b,color:#ffffff
+    style D fill:#ebd7ce,stroke:#a37e84,color:#1d1a1b
+    style E fill:#ebd7ce,stroke:#a37e84,color:#1d1a1b
+```
+
+> *“Building a meaningful product goes beyond individual features. Winning Best Social Impact mattered because our goal wasn’t just to calculate solar potential, but to help businesses actually adopt renewable energy.”*
+
+</details>
+
 ---
 
 ## 🚀 Featured projects
@@ -110,28 +115,28 @@ timeline
 <tr>
 <td width="50%" valign="top">
 
-### ⚡ [EnerPath AI](https://github.com/jiahui-1101/EnerPathAI)
-🥈 1st Runner-Up · 🌍 Best Social Impact — ATOX 2026<br/>
-Solar planning, financing & adoption for SMEs. I built the **3D Energy Studio**.<br/>
-`React` `TypeScript` `Three.js` `GIS` · [live ↗](https://ener-path-ai.vercel.app/)
-
-</td>
-<td width="50%" valign="top">
-
 ### 🚢 [HolyShip](https://github.com/jiahui-1101/HolyShip)
 🥇 Champion — Averis × Monash 2026<br/>
 Evidence-driven SI–BL document verification with human review.<br/>
 `React` `FastAPI` `AI verification` · [live ↗](https://holy-ship-five.vercel.app)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### 🌙 [UTMBright](https://github.com/jiahui-1101/CodeNection)
 🥇 Champion — CodeNection 2025<br/>
 Campus safety: walking groups, SOS, guardians, AI chat.<br/>
 `Flutter` `Firebase` `Google Maps`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ⚡ [EnerPath AI](https://github.com/jiahui-1101/EnerPathAI)
+🥈 1st Runner-Up · 🌍 Best Social Impact — ATOX 2026<br/>
+Solar planning, financing & adoption for SMEs. I built the **3D Energy Studio**.<br/>
+`React` `TypeScript` `Three.js` `GIS` · [live ↗](https://ener-path-ai.vercel.app/)
 
 </td>
 <td width="50%" valign="top">
@@ -169,9 +174,9 @@ One Hi3D-generated model staged live with Three.js.<br/>
 
 | Project | Achievement | Role | Contributions |
 |---|---|---|---|
-| [**EnerPath AI**](https://github.com/jiahui-1101/EnerPathAI) · ATOX × TAMAPUSC 2026 | 🥈 **1st Runner-Up** · 🌍 **Best Social Impact** | **Team Leader · Product Lead · 3D Developer** | Built the Interactive Energy Studio — 3D factory visualisation, rooftop solar-panel configuration and scenario comparison — and brought the five platform modules together into one adoption journey. |
 | [**HolyShip**](https://github.com/jiahui-1101/HolyShip) · Averis × Monash 2026 | 🥇 **Champion** | **Team Leader · Full-Stack Developer** | Led system integration across the backend, product API and dashboard; contributed email synchronisation, processing and storage services, human-review workflows, frontend integration, evaluation reporting and technical documentation. |
 | [**JustBrightForUTM**](https://github.com/jiahui-1101/CodeNection) · CodeNection 2025 | 🥇 **Champion** | **Team Leader · Lead Flutter/Firebase Developer** | Built major navigation, SOS/guardian flows, emergency contacts, community feed, AI chat, authentication, settings and reporting features; handled integration, security configuration and release fixes. |
+| [**EnerPath AI**](https://github.com/jiahui-1101/EnerPathAI) · ATOX × TAMAPUSC 2026 | 🥈 **1st Runner-Up** · 🌍 **Best Social Impact** | **Team Leader · Product Lead · 3D Developer** | Built the Interactive Energy Studio — 3D factory visualisation, rooftop solar-panel configuration and scenario comparison — and brought the five platform modules together into one adoption journey. |
 | [**CityResponder**](https://github.com/jiahui-1101/CityResponder) · ZTE Project Nexus 2026 | 🎯 **Top 5** | **Team Leader · Lead Full-Stack, IoT & Vision Developer** | Led end-to-end architecture and integration across FastAPI, MQTT, dual ESP32 nodes and YOLOv8 vision; contributed sensor/actuator workflows, computer vision integration and system validation. |
 | [**SeedDown**](https://github.com/jiahui-1101/SeedDown) · DIGITEX / UTMxHackathon / Smart Earth 2026 | 🌐 **Netizen Choice** · 🎯 **2× Finalist** | **Team Leader · Lead Full-Stack & IoT Developer** | Led frontend/backend integration across IoT telemetry, Firebase data, AI thresholds/advisor, farm setup and 3D views, device control, authentication, deployment and judge-facing documentation. |
 | [**Unclogged**](https://github.com/jiahui-1101/unclogged) · Delulu Hackathon 2025 | 🎯 **Finalist** | **Individual · Game Developer** | Built a humorous browser clicker adventure with timed running simulation, random interruptions, animated scenes and multiple endings. |
@@ -232,6 +237,7 @@ One Hi3D-generated model staged live with Three.js.<br/>
 ## 📊 By the numbers
 
 ```mermaid
+%%{init: {'theme':'base','themeVariables':{'pie1':'#836871','pie2':'#a37e84','pie3':'#cdadab','pie4':'#f6cdb6','pie5':'#917f88','pie6':'#1d1a1b','pie7':'#ebd7ce','pie8':'#8b8587','pieStrokeColor':'#ffffff','pieOuterStrokeColor':'#e8dedb'}}}%%
 pie showData
     title Primary language of my public repos
     "JavaScript" : 11
@@ -251,7 +257,7 @@ pie showData
 
 <img width="100%" src="assets/activity.svg" alt="Weekly contributions over the last 12 months" />
 
-<img width="85%" src="https://streak-stats.demolab.com?user=jiahui-1101&hide_border=true&background=0c1410&ring=84cc16&fire=f59e0b&currStreakLabel=a3e635&sideLabels=e9efe9&currStreakNum=ffffff&sideNums=ffffff&dates=9fb0a4&stroke=1f2d24" alt="Contribution streak" />
+<img width="85%" src="https://streak-stats.demolab.com?user=jiahui-1101&hide_border=true&background=fbf8f6&ring=a37e84&fire=e9a988&currStreakLabel=836871&sideLabels=1d1a1b&currStreakNum=1d1a1b&sideNums=1d1a1b&dates=917f88&stroke=e8dedb" alt="Contribution streak" />
 
 </div>
 
@@ -275,4 +281,4 @@ pie showData
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:f59e0b,50:84cc16,100:16a34a&height=110&section=footer" alt="" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:f6cdb6,50:cdadab,100:836871&height=110&section=footer" alt="" />

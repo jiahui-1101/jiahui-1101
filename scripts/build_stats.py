@@ -9,8 +9,9 @@ import subprocess
 from datetime import date
 
 USER = "jiahui-1101"
-BG, CARD, LINE, TEXT, MUTED = "#0c1410", "#132019", "#1f2d24", "#e9efe9", "#9fb0a4"
-LIME, GREEN, AMBER = "#a3e635", "#4ade80", "#f59e0b"
+# Cloud-pink palette: Mountbatten Pink, Silver Pink, Almond, Taupe Gray, Old Lavender, peach, black, white
+BG, CARD, LINE, TEXT, MUTED = "#fbf8f6", "#ffffff", "#e8dedb", "#1d1a1b", "#7d7478"
+LIME, GREEN, AMBER = "#836871", "#a37e84", "#e9a988"
 FONT = "font-family='Segoe UI, Inter, -apple-system, Helvetica, Arial, sans-serif'"
 
 QUERY = """
@@ -42,9 +43,9 @@ def stats_card(u):
         ("Contributions (last year)", cc["contributionCalendar"]["totalContributions"], LIME),
         ("Commits (last year)", cc["totalCommitContributions"] + cc["restrictedContributionsCount"], GREEN),
         ("Pull requests", cc["totalPullRequestContributions"], AMBER),
-        ("Public repositories", repos["totalCount"], "#60a5fa"),
-        ("Stars earned", sum(r["stargazerCount"] for r in repos["nodes"]), "#fbbf24"),
-        ("Followers", u["followers"]["totalCount"], "#c084fc"),
+        ("Public repositories", repos["totalCount"], "#917f88"),
+        ("Stars earned", sum(r["stargazerCount"] for r in repos["nodes"]), "#cdadab"),
+        ("Followers", u["followers"]["totalCount"], "#1d1a1b"),
     ]
     w, h = 495, 200
     rows = []
@@ -55,7 +56,7 @@ def stats_card(u):
                     f"<text x='{x + 18}' y='{y}' fill='{MUTED}' font-size='13'>{label}</text>"
                     f"<text x='{x + 218}' y='{y}' fill='{TEXT}' font-size='15' font-weight='700' text-anchor='end'>{value}</text>")
     return (f"<svg xmlns='http://www.w3.org/2000/svg' width='{w}' height='{h}' viewBox='0 0 {w} {h}' {FONT}>"
-            f"<rect width='{w}' height='{h}' rx='14' fill='{BG}'/>"
+            f"<rect x='.5' y='.5' width='{w - 1}' height='{h - 1}' rx='14' fill='{BG}' stroke='{LINE}'/>"
             f"<text x='24' y='38' fill='{LIME}' font-size='18' font-weight='700'>Wong Jia Hui’s GitHub</text>"
             f"<text x='{w - 24}' y='38' fill='{MUTED}' font-size='11' text-anchor='end'>updated {date.today():%d %b %Y}</text>"
             + "".join(rows) + "</svg>")
@@ -86,7 +87,7 @@ def languages_card(u):
                       f"<text x='{lx + 16}' y='{ly}' fill='{TEXT}' font-size='13'>{esc(name)}</text>"
                       f"<text x='{lx + 218}' y='{ly}' fill='{MUTED}' font-size='13' text-anchor='end'>{size / whole * 100:.1f}%</text>")
     return (f"<svg xmlns='http://www.w3.org/2000/svg' width='{w}' height='{h}' viewBox='0 0 {w} {h}' {FONT}>"
-            f"<rect width='{w}' height='{h}' rx='14' fill='{BG}'/>"
+            f"<rect x='.5' y='.5' width='{w - 1}' height='{h - 1}' rx='14' fill='{BG}' stroke='{LINE}'/>"
             f"<text x='24' y='38' fill='{LIME}' font-size='18' font-weight='700'>Languages by code size</text>"
             f"<clipPath id='c'><rect x='24' y='56' width='{w - 48}' height='12' rx='6'/></clipPath><g clip-path='url(#c)'>"
             + "".join(bar) + "</g>" + "".join(legend) + "</svg>")
@@ -115,7 +116,7 @@ def activity_card(u):
             f"<defs><linearGradient id='g' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='{GREEN}' stop-opacity='.45'/>"
             f"<stop offset='1' stop-color='{GREEN}' stop-opacity='0'/></linearGradient>"
             f"<linearGradient id='l' x1='0' x2='1'><stop offset='0' stop-color='{GREEN}'/><stop offset='.6' stop-color='{LIME}'/><stop offset='1' stop-color='{AMBER}'/></linearGradient></defs>"
-            f"<rect width='{w}' height='{h}' rx='14' fill='{BG}'/>{grid}"
+            f"<rect x='.5' y='.5' width='{w - 1}' height='{h - 1}' rx='14' fill='{BG}' stroke='{LINE}'/>{grid}"
             f"<text x='{pad}' y='36' fill='{LIME}' font-size='18' font-weight='700'>Weekly contributions · last 12 months</text>"
             f"<text x='{w - pad}' y='36' fill='{MUTED}' font-size='13' text-anchor='end'>{total} contributions · peak week {peak}</text>"
             f"<polygon points='{area}' fill='url(#g)'/><polyline points='{line}' fill='none' stroke='url(#l)' stroke-width='3' stroke-linejoin='round'/>"
