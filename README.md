@@ -1,5 +1,5 @@
 <!-- Header -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1d1d1f,50:2764cb,100:9bbcf5&height=200&section=header&text=Wong%20Jia%20Hui&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Software%20Engineering%20%C2%B7%20UTM%20%C2%B7%20Hackathon%20Team%20Leader&descSize=18&descAlignY=58&animation=fadeIn" alt="Wong Jia Hui" />
+<a href="https://wong-jia-hui-portfolio.vercel.app"><img width="100%" src="assets/header.svg" alt="Wong Jia Hui · Software Engineering · UTM · Ideas, meet real life." /></a>
 
 <div align="center">
 
@@ -54,9 +54,9 @@ timeline
 
 | Award | Event | Year | Role |
 |---|---|---:|---|
-| 🥈 **1st Runner-Up** · 🌍 **Best Social Impact** | ATOX × TAMAPUSC Malaysia AI Hackathon | 2026 | Team Leader · Product Lead |
 | 🥇 **Champion** | Averis × Monash Hackathon | 2026 | Team Leader |
 | 🥇 **Champion** | CodeNection | 2025 | Team Leader |
+| 🥈 **1st Runner-Up** · 🌍 **Best Social Impact** | ATOX × TAMAPUSC Malaysia AI Hackathon | 2026 | Team Leader · Product Lead |
 | 🎯 **Top 5** | ZTE Project Nexus | 2026 | Team Leader |
 | 🌐 **Netizen Choice Award** | DIGITEX | 2026 | Team Leader |
 | 🎯 **Finalist** | UTMxHackathon | 2026 | Team Leader |
@@ -281,4 +281,3 @@ pie showData
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:9bbcf5,50:2764cb,100:1d1d1f&height=110&section=footer" alt="" />
