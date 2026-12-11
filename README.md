@@ -1,22 +1,22 @@
 <!-- Header -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:836871,50:cdadab,100:f6cdb6&height=200&section=header&text=Wong%20Jia%20Hui&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Software%20Engineering%20%C2%B7%20UTM%20%C2%B7%20Hackathon%20Team%20Leader&descSize=18&descAlignY=58&animation=fadeIn" alt="Wong Jia Hui" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1d1d1f,50:2764cb,100:9bbcf5&height=200&section=header&text=Wong%20Jia%20Hui&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Software%20Engineering%20%C2%B7%20UTM%20%C2%B7%20Hackathon%20Team%20Leader&descSize=18&descAlignY=58&animation=fadeIn" alt="Wong Jia Hui" />
 
 <div align="center">
 
 <a href="https://wong-jia-hui-portfolio.vercel.app">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=2800&pause=900&color=A37E84&center=true&vCenter=true&width=620&lines=I+turn+ideas+into+systems+that+work+in+real+life.;Building+3D+energy+studios+%E2%9A%A1;AI+%C2%B7+Full-stack+%C2%B7+IoT+%C2%B7+3D;2%C3%97+Hackathon+Champion+%F0%9F%8F%86" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=2800&pause=900&color=2764CB&center=true&vCenter=true&width=620&lines=I+turn+ideas+into+systems+that+work+in+real+life.;Building+3D+energy+studios+%E2%9A%A1;AI+%C2%B7+Full-stack+%C2%B7+IoT+%C2%B7+3D;2%C3%97+Hackathon+Champion+%F0%9F%8F%86" alt="Typing intro" />
 </a>
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-wong--jia--hui--portfolio-1d1a1b?style=for-the-badge&logo=vercel&logoColor=white)](https://wong-jia-hui-portfolio.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Wong%20Jia%20Hui-836871?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/wong-jia-hui-b09081418/)
-[![Email](https://img.shields.io/badge/Email-wongjiahui.0111-a37e84?style=for-the-badge&logo=gmail&logoColor=white)](mailto:wongjiahui.0111@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-wong--jia--hui--portfolio-1d1d1f?style=for-the-badge&logo=vercel&logoColor=white)](https://wong-jia-hui-portfolio.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Wong%20Jia%20Hui-2764cb?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/wong-jia-hui-b09081418/)
+[![Email](https://img.shields.io/badge/Email-wongjiahui.0111-5b8def?style=for-the-badge&logo=gmail&logoColor=white)](mailto:wongjiahui.0111@gmail.com)
 
-![CGPA](https://img.shields.io/badge/CGPA-4.00%20%2F%204.00-cdadab?style=flat-square)
-![Champion](https://img.shields.io/badge/%F0%9F%A5%87%20Champion-%C3%972-1d1a1b?style=flat-square)
-![Latest](https://img.shields.io/badge/Latest-1st%20Runner--Up%20%C2%B7%20ATOX%202026-a37e84?style=flat-square)
-![Profile views](https://komarev.com/ghpvc/?username=jiahui-1101&style=flat-square&color=917f88&label=profile+views)
+![CGPA](https://img.shields.io/badge/CGPA-4.00%20%2F%204.00-9bbcf5?style=flat-square)
+![Champion](https://img.shields.io/badge/%F0%9F%A5%87%20Champion-%C3%972-1d1d1f?style=flat-square)
+![Latest](https://img.shields.io/badge/Latest-1st%20Runner--Up%20%C2%B7%20ATOX%202026-5b8def?style=flat-square)
+![Profile views](https://komarev.com/ghpvc/?username=jiahui-1101&style=flat-square&color=6e6e73&label=profile+views)
 
 </div>
 
@@ -40,7 +40,7 @@ const jiaHui = {
 ## 🏆 Hackathon journey
 
 ```mermaid
-%%{init: {'theme':'base','themeVariables':{'cScale0':'#ebd7ce','cScale1':'#cdadab','cScale2':'#a37e84','cScale3':'#917f88','cScale4':'#836871','cScale5':'#f6cdb6','cScale6':'#1d1a1b','cScaleLabel6':'#ffffff','cScaleLabel4':'#ffffff','cScaleLabel3':'#ffffff','cScaleLabel2':'#ffffff'}}}%%
+%%{init: {'theme':'base','themeVariables':{'cScale0':'#e8effc','cScale1':'#9bbcf5','cScale2':'#5b8def','cScale3':'#6e6e73','cScale4':'#2764cb','cScale5':'#c9d8f2','cScale6':'#1d1d1f','cScaleLabel6':'#ffffff','cScaleLabel4':'#ffffff','cScaleLabel3':'#ffffff','cScaleLabel2':'#ffffff'}}}%%
 timeline
     title From first hackathon to latest podium
     Oct 2025 : 🥇 Champion — CodeNection (UTMBright)
@@ -79,8 +79,8 @@ timeline
 Solar planning & adoption for Malaysian SMEs: cost, financing, policy eligibility and landlord consent.
 As **Leader & Product Lead**, I built the **Interactive Energy Studio**: 3D factories, rooftop PV configuration and scenario comparison.
 
-[![Live demo](https://img.shields.io/badge/Live%20demo-ener--path--ai-a37e84?style=flat-square&logo=vercel&logoColor=white)](https://ener-path-ai.vercel.app/)
-[![Code](https://img.shields.io/badge/Code-EnerPathAI-1d1a1b?style=flat-square&logo=github)](https://github.com/jiahui-1101/EnerPathAI)
+[![Live demo](https://img.shields.io/badge/Live%20demo-ener--path--ai-5b8def?style=flat-square&logo=vercel&logoColor=white)](https://ener-path-ai.vercel.app/)
+[![Code](https://img.shields.io/badge/Code-EnerPathAI-1d1d1f?style=flat-square&logo=github)](https://github.com/jiahui-1101/EnerPathAI)
 
 </td>
 </tr>
@@ -96,11 +96,11 @@ flowchart LR
     B --> C["🏭 Interactive<br/>Energy Studio (3D)<br/><b>Wong Jia Hui</b>"]
     C --> D["🤝 Adoption &<br/>Financing<br/><i>Loh Su Ting</i>"]
     D --> E["🏛️ Privacy &<br/>Regional Intelligence<br/><i>Wong Zi Qi</i>"]
-    style A fill:#ebd7ce,stroke:#a37e84,color:#1d1a1b
-    style B fill:#ebd7ce,stroke:#a37e84,color:#1d1a1b
-    style C fill:#836871,stroke:#1d1a1b,color:#ffffff
-    style D fill:#ebd7ce,stroke:#a37e84,color:#1d1a1b
-    style E fill:#ebd7ce,stroke:#a37e84,color:#1d1a1b
+    style A fill:#e8effc,stroke:#5b8def,color:#1d1d1f
+    style B fill:#e8effc,stroke:#5b8def,color:#1d1d1f
+    style C fill:#2764cb,stroke:#1d1d1f,color:#ffffff
+    style D fill:#e8effc,stroke:#5b8def,color:#1d1d1f
+    style E fill:#e8effc,stroke:#5b8def,color:#1d1d1f
 ```
 
 > *“Building a meaningful product goes beyond individual features. Winning Best Social Impact mattered because our goal wasn’t just to calculate solar potential, but to help businesses actually adopt renewable energy.”*
@@ -237,7 +237,7 @@ One Hi3D-generated model staged live with Three.js.<br/>
 ## 📊 By the numbers
 
 ```mermaid
-%%{init: {'theme':'base','themeVariables':{'pie1':'#836871','pie2':'#a37e84','pie3':'#cdadab','pie4':'#f6cdb6','pie5':'#917f88','pie6':'#1d1a1b','pie7':'#ebd7ce','pie8':'#8b8587','pieStrokeColor':'#ffffff','pieOuterStrokeColor':'#e8dedb'}}}%%
+%%{init: {'theme':'base','themeVariables':{'pie1':'#2764cb','pie2':'#5b8def','pie3':'#9bbcf5','pie4':'#c9d8f2','pie5':'#6e6e73','pie6':'#1d1d1f','pie7':'#e8effc','pie8':'#a1a1a6','pieStrokeColor':'#ffffff','pieOuterStrokeColor':'#dedee1'}}}%%
 pie showData
     title Primary language of my public repos
     "JavaScript" : 11
@@ -257,7 +257,7 @@ pie showData
 
 <img width="100%" src="assets/activity.svg" alt="Weekly contributions over the last 12 months" />
 
-<img width="85%" src="https://streak-stats.demolab.com?user=jiahui-1101&hide_border=true&background=fbf8f6&ring=a37e84&fire=e9a988&currStreakLabel=836871&sideLabels=1d1a1b&currStreakNum=1d1a1b&sideNums=1d1a1b&dates=917f88&stroke=e8dedb" alt="Contribution streak" />
+<img width="85%" src="https://streak-stats.demolab.com?user=jiahui-1101&hide_border=true&background=f5f5f7&ring=5b8def&fire=5b8def&currStreakLabel=2764cb&sideLabels=1d1d1f&currStreakNum=1d1d1f&sideNums=1d1d1f&dates=6e6e73&stroke=dedee1" alt="Contribution streak" />
 
 </div>
 
@@ -281,4 +281,4 @@ pie showData
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:f6cdb6,50:cdadab,100:836871&height=110&section=footer" alt="" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:9bbcf5,50:2764cb,100:1d1d1f&height=110&section=footer" alt="" />

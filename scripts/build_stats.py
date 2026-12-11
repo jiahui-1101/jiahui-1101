@@ -9,9 +9,9 @@ import subprocess
 from datetime import date
 
 USER = "jiahui-1101"
-# Cloud-pink palette: Mountbatten Pink, Silver Pink, Almond, Taupe Gray, Old Lavender, peach, black, white
-BG, CARD, LINE, TEXT, MUTED = "#fbf8f6", "#ffffff", "#e8dedb", "#1d1a1b", "#7d7478"
-LIME, GREEN, AMBER = "#836871", "#a37e84", "#e9a988"
+# Portfolio palette: ink #1d1d1f, blue #2764cb, light blues, greys, white
+BG, CARD, LINE, TEXT, MUTED = "#f5f5f7", "#ffffff", "#dedee1", "#1d1d1f", "#6e6e73"
+LIME, GREEN, AMBER = "#2764cb", "#5b8def", "#9bbcf5"
 FONT = "font-family='Segoe UI, Inter, -apple-system, Helvetica, Arial, sans-serif'"
 
 QUERY = """
@@ -43,9 +43,9 @@ def stats_card(u):
         ("Contributions (last year)", cc["contributionCalendar"]["totalContributions"], LIME),
         ("Commits (last year)", cc["totalCommitContributions"] + cc["restrictedContributionsCount"], GREEN),
         ("Pull requests", cc["totalPullRequestContributions"], AMBER),
-        ("Public repositories", repos["totalCount"], "#917f88"),
-        ("Stars earned", sum(r["stargazerCount"] for r in repos["nodes"]), "#cdadab"),
-        ("Followers", u["followers"]["totalCount"], "#1d1a1b"),
+        ("Public repositories", repos["totalCount"], "#6e6e73"),
+        ("Stars earned", sum(r["stargazerCount"] for r in repos["nodes"]), "#9bbcf5"),
+        ("Followers", u["followers"]["totalCount"], "#1d1d1f"),
     ]
     w, h = 495, 200
     rows = []
