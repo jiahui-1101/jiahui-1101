@@ -246,14 +246,12 @@ pie showData
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=jiahui-1101&show_icons=true&hide_border=true&count_private=true&bg_color=0c1410&title_color=a3e635&icon_color=4ade80&text_color=e9efe9&rank_icon=github" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jiahui-1101&layout=compact&hide_border=true&bg_color=0c1410&title_color=a3e635&text_color=e9efe9&langs_count=8" alt="Top languages" />
+<img width="49%" src="assets/stats.svg" alt="GitHub stats" />
+<img width="49%" src="assets/languages.svg" alt="Languages by code size" />
+
+<img width="100%" src="assets/activity.svg" alt="Weekly contributions over the last 12 months" />
 
 <img width="85%" src="https://streak-stats.demolab.com?user=jiahui-1101&hide_border=true&background=0c1410&ring=84cc16&fire=f59e0b&currStreakLabel=a3e635&sideLabels=e9efe9&currStreakNum=ffffff&sideNums=ffffff&dates=9fb0a4&stroke=1f2d24" alt="Contribution streak" />
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=jiahui-1101&bg_color=0c1410&color=a3e635&line=4ade80&point=f59e0b&area=true&area_color=16a34a&hide_border=true&title_color=a3e635&custom_title=Contribution%20activity" alt="Contribution activity graph" />
-
-<img src="https://github-profile-trophy.vercel.app/?username=jiahui-1101&theme=gruvbox&no-frame=true&no-bg=true&margin-w=6&column=7" alt="GitHub trophies" />
 
 </div>
 
